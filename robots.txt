@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lobsterdiscriminate.github.io/cyberpunk-2077-mod-menu/sitemap.xml
